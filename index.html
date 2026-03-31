@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gibble Search</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      flex-direction: column;
+    }
+
+    .logo {
+      font-size: 60px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .logo span:nth-child(1) { color: #4285F4; }
+    .logo span:nth-child(2) { color: #EA4335; }
+    .logo span:nth-child(3) { color: #FBBC05; }
+    .logo span:nth-child(4) { color: #4285F4; }
+    .logo span:nth-child(5) { color: #34A853; }
+    .logo span:nth-child(6) { color: #EA4335; }
+
+    .search-box {
+      width: 400px;
+      padding: 12px;
+      font-size: 16px;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 15px;
+      margin: 5px;
+      border: none;
+      background: #f8f9fa;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #e8e8e8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOGO -->
+  <div class="logo">
+    <span>G</span><span>i</span><span>b</span><span>b</span><span>l</span><span>e</span>
+  </div>
+
+  <!-- SEARCH -->
+  <input class="search-box" id="searchInput" placeholder="Search the web...">
+
+  <!-- BUTTONS -->
+  <div class="buttons">
+    <button onclick="search()">Search</button>
+    <button onclick="feelingLucky()">I'm Feeling Lucky</button>
+  </div>
+
+  <script>
+    function search() {
+      const query = document.getElementById("searchInput").value;
+      window.location.href = "https://www.google.com/search?q=" + encodeURIComponent(query);
+    }
+
+    function feelingLucky() {
+      const query = document.getElementById("searchInput").value;
+      window.location.href = "https://www.google.com/search?q=" + encodeURIComponent(query);
+    }
+  </script>
+
+</body>
+</html>
